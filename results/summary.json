@@ -1,0 +1,173 @@
+{
+  "generatedAt": "2026-04-27T10:43:04.772Z",
+  "totalDomains": 200,
+  "successful": 187,
+  "failed": 13,
+  "totalTechnologies": 1119,
+  "uniqueTechnologies": 41,
+  "topTechnologies": [
+    {
+      "name": "Google Analytics",
+      "count": 149
+    },
+    {
+      "name": "Bootstrap",
+      "count": 139
+    },
+    {
+      "name": "Tailwind CSS",
+      "count": 116
+    },
+    {
+      "name": "jQuery",
+      "count": 108
+    },
+    {
+      "name": "Webflow",
+      "count": 83
+    },
+    {
+      "name": "WordPress",
+      "count": 76
+    },
+    {
+      "name": "Ghost",
+      "count": 57
+    },
+    {
+      "name": "Google Tag Manager",
+      "count": 52
+    },
+    {
+      "name": "Cloudflare",
+      "count": 48
+    },
+    {
+      "name": "Laravel",
+      "count": 26
+    },
+    {
+      "name": "PHP",
+      "count": 25
+    },
+    {
+      "name": "Microsoft 365",
+      "count": 25
+    },
+    {
+      "name": "Google Workspace",
+      "count": 25
+    },
+    {
+      "name": "Elementor",
+      "count": 17
+    },
+    {
+      "name": "LiteSpeed",
+      "count": 16
+    },
+    {
+      "name": "React",
+      "count": 16
+    },
+    {
+      "name": "AWS CloudFront",
+      "count": 15
+    },
+    {
+      "name": "Facebook Pixel",
+      "count": 15
+    },
+    {
+      "name": "WP Engine",
+      "count": 11
+    },
+    {
+      "name": "Sentry",
+      "count": 10
+    }
+  ],
+  "categoryBreakdown": {
+    "CSS Framework": {
+      "Tailwind CSS": 116,
+      "Bootstrap": 139,
+      "Materialize": 1
+    },
+    "Analytics": {
+      "Google Analytics": 149,
+      "Facebook Pixel": 15
+    },
+    "CMS": {
+      "WordPress": 76,
+      "Ghost": 57,
+      "Joomla": 2,
+      "Drupal": 2
+    },
+    "JavaScript Library": {
+      "jQuery": 108
+    },
+    "Website Builder": {
+      "Webflow": 83,
+      "Squarespace": 7,
+      "Wix": 9
+    },
+    "CDN": {
+      "Cloudflare": 48,
+      "AWS CloudFront": 15
+    },
+    "Tag Manager": {
+      "Google Tag Manager": 52
+    },
+    "Email": {
+      "Microsoft 365": 25,
+      "Google Workspace": 25
+    },
+    "Web Framework": {
+      "Laravel": 26,
+      "Ruby on Rails": 4,
+      "Django": 8,
+      "ASP.NET": 6
+    },
+    "Web Server": {
+      "LiteSpeed": 16,
+      "Apache": 8,
+      "IIS": 5,
+      "Nginx": 7
+    },
+    "Programming Language": {
+      "PHP": 25
+    },
+    "JavaScript Framework": {
+      "React": 16,
+      "Angular": 1,
+      "Vue.js": 4,
+      "Next.js": 1,
+      "Nuxt.js": 1
+    },
+    "WordPress Plugin": {
+      "Divi Builder": 6,
+      "Elementor": 17
+    },
+    "Hosting": {
+      "WP Engine": 11
+    },
+    "Error Monitoring": {
+      "Sentry": 10
+    },
+    "DNS": {
+      "AWS Route53": 6
+    },
+    "PaaS": {
+      "Netlify": 4
+    },
+    "E-commerce": {
+      "Shopify": 4
+    },
+    "Monitoring": {
+      "Datadog RUM": 2
+    },
+    "CRM": {
+      "HubSpot": 2
+    }
+  }
+}
