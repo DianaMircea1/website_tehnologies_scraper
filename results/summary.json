@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-04-27T10:43:04.772Z",
+  "generatedAt": "2026-04-27T13:14:40.885Z",
   "totalDomains": 200,
-  "successful": 187,
-  "failed": 13,
-  "totalTechnologies": 1119,
+  "successful": 190,
+  "failed": 10,
+  "totalTechnologies": 1157,
   "uniqueTechnologies": 41,
   "topTechnologies": [
     {
       "name": "Google Analytics",
-      "count": 149
+      "count": 154
     },
     {
       "name": "Bootstrap",
-      "count": 139
+      "count": 145
     },
     {
       "name": "Tailwind CSS",
-      "count": 116
+      "count": 121
     },
     {
       "name": "jQuery",
-      "count": 108
+      "count": 113
     },
     {
       "name": "Webflow",
-      "count": 83
+      "count": 90
     },
     {
       "name": "WordPress",
@@ -32,22 +32,22 @@
     },
     {
       "name": "Ghost",
-      "count": 57
+      "count": 58
     },
     {
       "name": "Google Tag Manager",
-      "count": 52
+      "count": 55
     },
     {
       "name": "Cloudflare",
-      "count": 48
+      "count": 49
     },
     {
-      "name": "Laravel",
+      "name": "Google Workspace",
       "count": 26
     },
     {
-      "name": "PHP",
+      "name": "Laravel",
       "count": 25
     },
     {
@@ -55,23 +55,19 @@
       "count": 25
     },
     {
-      "name": "Google Workspace",
-      "count": 25
+      "name": "PHP",
+      "count": 24
     },
     {
       "name": "Elementor",
+      "count": 19
+    },
+    {
+      "name": "React",
       "count": 17
     },
     {
       "name": "LiteSpeed",
-      "count": 16
-    },
-    {
-      "name": "React",
-      "count": 16
-    },
-    {
-      "name": "AWS CloudFront",
       "count": 15
     },
     {
@@ -79,80 +75,84 @@
       "count": 15
     },
     {
-      "name": "WP Engine",
-      "count": 11
+      "name": "AWS CloudFront",
+      "count": 14
     },
     {
       "name": "Sentry",
-      "count": 10
+      "count": 11
+    },
+    {
+      "name": "WP Engine",
+      "count": 11
     }
   ],
   "categoryBreakdown": {
     "CSS Framework": {
-      "Tailwind CSS": 116,
-      "Bootstrap": 139,
+      "Tailwind CSS": 121,
+      "Bootstrap": 145,
       "Materialize": 1
     },
     "Analytics": {
-      "Google Analytics": 149,
+      "Google Analytics": 154,
       "Facebook Pixel": 15
     },
     "CMS": {
       "WordPress": 76,
-      "Ghost": 57,
+      "Ghost": 58,
       "Joomla": 2,
       "Drupal": 2
     },
     "JavaScript Library": {
-      "jQuery": 108
+      "jQuery": 113
     },
     "Website Builder": {
-      "Webflow": 83,
+      "Webflow": 90,
       "Squarespace": 7,
-      "Wix": 9
+      "Wix": 10
     },
     "CDN": {
-      "Cloudflare": 48,
-      "AWS CloudFront": 15
+      "Cloudflare": 49,
+      "AWS CloudFront": 14
     },
     "Tag Manager": {
-      "Google Tag Manager": 52
+      "Google Tag Manager": 55
     },
     "Email": {
       "Microsoft 365": 25,
-      "Google Workspace": 25
+      "Google Workspace": 26
     },
     "Web Framework": {
-      "Laravel": 26,
+      "Laravel": 25,
       "Ruby on Rails": 4,
-      "Django": 8,
-      "ASP.NET": 6
+      "Django": 9,
+      "ASP.NET": 7
     },
     "Web Server": {
-      "LiteSpeed": 16,
+      "LiteSpeed": 15,
       "Apache": 8,
-      "IIS": 5,
+      "IIS": 6,
       "Nginx": 7
     },
+    "WordPress Plugin": {
+      "Elementor": 19,
+      "Divi Builder": 6
+    },
     "Programming Language": {
-      "PHP": 25
+      "PHP": 24
     },
     "JavaScript Framework": {
-      "React": 16,
+      "React": 17,
       "Angular": 1,
       "Vue.js": 4,
       "Next.js": 1,
       "Nuxt.js": 1
     },
-    "WordPress Plugin": {
-      "Divi Builder": 6,
-      "Elementor": 17
+    "Error Monitoring": {
+      "Sentry": 11
     },
     "Hosting": {
       "WP Engine": 11
-    },
-    "Error Monitoring": {
-      "Sentry": 10
     },
     "DNS": {
       "AWS Route53": 6

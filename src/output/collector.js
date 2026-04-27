@@ -29,7 +29,6 @@ function buildFailedResult(job, finishedAt) {
     errorCode: 'QUEUE_JOB_FAILED',
     errorStage: 'queue',
     attemptedUrls: [url],
-    remediation: 'Inspect worker logs for this job and retry the domain. Consider increasing timeout/backoff.',
     sslCertificate: /CERT|SSL|TLS/i.test(String(job.failedReason || '')) ? 'unsafe' : 'safe',
   };
 }

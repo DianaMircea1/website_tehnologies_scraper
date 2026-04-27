@@ -13,28 +13,6 @@ const PAGE_RESTART_INTERVAL = 50;
 
 let browser = null;
 
-function buildRemediation(code = '', message = '') {
-  const c = String(code || '').toUpperCase();
-  const m = String(message || '').toUpperCase();
-
-  if (c.includes('NAME_NOT_RESOLVED') || c.includes('ENOTFOUND') || c.includes('EAI_AGAIN')) {
-    return 'DNS/domain issue: verify domain spelling and DNS records; retry later for temporary DNS resolution failures.';
-  }
-  if (c.includes('CERT') || c.includes('SSL') || c.includes('TLS') || m.includes('CERT') || m.includes('SSL') || m.includes('TLS')) {
-    return 'HTTPS certificate/TLS issue: fix certificate on target site or allow HTTP fallback; for diagnostics you can run with ignoreHTTPSErrors=true.';
-  }
-  if (c.includes('TIMEOUT') || c.includes('TIMEDOUT')) {
-    return 'Connection timeout: increase PLAYWRIGHT_TIMEOUT, lower concurrency, and retry domain with backoff.';
-  }
-  if (c.includes('ECONNREFUSED')) {
-    return 'Connection refused: site/server may be down or port blocked; retry later and validate that HTTPS endpoint is listening.';
-  }
-  if (m.includes('BROWSER IS NOT CONNECTED')) {
-    return 'Worker/browser instability: restart worker, reduce concurrency, and ensure the browser process is not being killed by the OS.';
-  }
-  return 'General navigation failure: retry domain, inspect raw error logs, and run one-off debug crawl for this URL.';
-}
-
 async function processDomain({ domain, url }) {
   const startTime = Date.now();
   console.log(`[Worker] ${new Date().toISOString()} Processing: ${domain}`);
@@ -61,7 +39,6 @@ async function processDomain({ domain, url }) {
         errorCode: technicalCode,
         errorStage: pageData?.stage || 'navigation',
         attemptedUrls: pageData?.attemptedUrls || [url],
-        remediation: buildRemediation(technicalCode, technicalMessage),
         sslCertificate: pageData?.sslCertificate || 'safe',
       };
     }
@@ -81,14 +58,13 @@ async function processDomain({ domain, url }) {
       errorCode: null,
       errorStage: null,
       attemptedUrls: [url],
-      remediation: null,
       sslCertificate: pageData.sslCertificate || 'safe',
     };
 
-    console.log(`[Worker] ✓ ${domain} — ${technologies.length} technologies found (${result.crawlDurationMs}ms)`);
+    console.log(`[Worker] ${domain} — ${technologies.length} technologies found (${result.crawlDurationMs}ms)`);
     return result;
   } catch (err) {
-    console.error(`[Worker] ✗ ${domain} — Error: ${err.message}`);
+    console.error(`[Worker] ${domain} — Error: ${err.message}`);
     return {
       domain,
       url,
@@ -102,7 +78,6 @@ async function processDomain({ domain, url }) {
       errorCode: 'UNEXPECTED_WORKER_ERROR',
       errorStage: 'worker',
       attemptedUrls: [url],
-      remediation: buildRemediation('UNEXPECTED_WORKER_ERROR', err.message),
       sslCertificate: /CERT|SSL|TLS/i.test(String(err.message || '')) ? 'unsafe' : 'safe',
     };
   }

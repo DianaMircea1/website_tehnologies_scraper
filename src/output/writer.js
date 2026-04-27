@@ -63,7 +63,6 @@ function toFlatResultRow(result) {
     error: result.error || null,
     errorCode: result.errorCode || null,
     errorStage: result.errorStage || null,
-    remediation: result.remediation || null,
     attemptedUrls: JSON.stringify(result.attemptedUrls || []),
   };
 }
@@ -103,7 +102,6 @@ function buildFailedReport(results) {
       technicalCode: result.errorCode || null,
       stage: result.errorStage || null,
       attemptedUrls: result.attemptedUrls || [],
-      remediation: result.remediation || 'Retry with debug logs to identify the exact navigation failure.',
     }));
 
   const reasonCounts = {};

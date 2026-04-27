@@ -1,11 +1,7 @@
 {
-  "generatedAt": "2026-04-27T10:43:04.775Z",
-  "totalFailed": 13,
+  "generatedAt": "2026-04-27T13:14:40.888Z",
+  "totalFailed": 10,
   "groupedReasons": [
-    {
-      "reason": "Browser is not connected",
-      "count": 3
-    },
     {
       "reason": "page.goto: Navigation to \"http://1stclairavewest.com/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"",
       "count": 1
@@ -53,10 +49,6 @@
       "count": 5
     },
     {
-      "technicalCode": "UNEXPECTED_WORKER_ERROR",
-      "count": 3
-    },
-    {
       "technicalCode": "ERR_CONNECTION_REFUSED",
       "count": 3
     },
@@ -67,41 +59,11 @@
   ],
   "failures": [
     {
-      "domain": "joburgheritage.org.za",
-      "url": "https://joburgheritage.org.za",
-      "finalUrl": "https://joburgheritage.org.za",
-      "statusCode": null,
-      "crawledAt": "2026-04-27T10:42:54.008Z",
-      "sslCertificate": "safe",
-      "reason": "Browser is not connected",
-      "technicalCode": "UNEXPECTED_WORKER_ERROR",
-      "stage": "worker",
-      "attemptedUrls": [
-        "https://joburgheritage.org.za"
-      ],
-      "remediation": "Worker/browser instability: restart worker, reduce concurrency, and ensure the browser process is not being killed by the OS."
-    },
-    {
-      "domain": "construccionesyatecnicas.com",
-      "url": "https://construccionesyatecnicas.com",
-      "finalUrl": "https://construccionesyatecnicas.com",
-      "statusCode": null,
-      "crawledAt": "2026-04-27T10:42:53.978Z",
-      "sslCertificate": "safe",
-      "reason": "Browser is not connected",
-      "technicalCode": "UNEXPECTED_WORKER_ERROR",
-      "stage": "worker",
-      "attemptedUrls": [
-        "https://construccionesyatecnicas.com"
-      ],
-      "remediation": "Worker/browser instability: restart worker, reduce concurrency, and ensure the browser process is not being killed by the OS."
-    },
-    {
       "domain": "1stclairavewest.com",
       "url": "https://1stclairavewest.com",
       "finalUrl": "https://1stclairavewest.com",
       "statusCode": null,
-      "crawledAt": "2026-04-27T10:42:52.664Z",
+      "crawledAt": "2026-04-27T13:14:21.420Z",
       "sslCertificate": "safe",
       "reason": "page.goto: Navigation to \"http://1stclairavewest.com/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"",
       "technicalCode": "ERR_SSL_VERSION_OR_CIPHER_MISMATCH",
@@ -117,7 +79,7 @@
       "url": "https://aardvarkelectriccorp.com",
       "finalUrl": "https://aardvarkelectriccorp.com",
       "statusCode": null,
-      "crawledAt": "2026-04-27T10:42:48.955Z",
+      "crawledAt": "2026-04-27T13:14:17.429Z",
       "sslCertificate": "safe",
       "reason": "page.goto: Navigation to \"http://aardvarkelectriccorp.com/\" is interrupted by another navigation to \"chrome-error://chromewebdata/\"",
       "technicalCode": "ERR_SSL_VERSION_OR_CIPHER_MISMATCH",
@@ -133,7 +95,7 @@
       "url": "https://celiabedilia.com",
       "finalUrl": "https://celiabedilia.com",
       "statusCode": null,
-      "crawledAt": "2026-04-27T10:42:42.468Z",
+      "crawledAt": "2026-04-27T13:14:10.422Z",
       "sslCertificate": "safe",
       "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://celiabedilia.com/",
       "technicalCode": "ERR_NAME_NOT_RESOLVED",
@@ -148,7 +110,7 @@
       "url": "https://jonesbuickgmc.com",
       "finalUrl": "https://jonesbuickgmc.com",
       "statusCode": null,
-      "crawledAt": "2026-04-27T10:42:35.669Z",
+      "crawledAt": "2026-04-27T13:14:02.429Z",
       "sslCertificate": "safe",
       "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://jonesbuickgmc.com/",
       "technicalCode": "ERR_NAME_NOT_RESOLVED",
@@ -159,26 +121,11 @@
       "remediation": "DNS/domain issue: verify domain spelling and DNS records; retry later for temporary DNS resolution failures."
     },
     {
-      "domain": "northshoremacnut.com",
-      "url": "https://northshoremacnut.com",
-      "finalUrl": "https://northshoremacnut.com",
-      "statusCode": null,
-      "crawledAt": "2026-04-27T10:42:32.027Z",
-      "sslCertificate": "safe",
-      "reason": "Browser is not connected",
-      "technicalCode": "UNEXPECTED_WORKER_ERROR",
-      "stage": "worker",
-      "attemptedUrls": [
-        "https://northshoremacnut.com"
-      ],
-      "remediation": "Worker/browser instability: restart worker, reduce concurrency, and ensure the browser process is not being killed by the OS."
-    },
-    {
       "domain": "wglchurch.com",
       "url": "https://wglchurch.com",
       "finalUrl": "https://wglchurch.com",
       "statusCode": null,
-      "crawledAt": "2026-04-27T10:42:28.987Z",
+      "crawledAt": "2026-04-27T13:13:54.246Z",
       "sslCertificate": "safe",
       "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://wglchurch.com/",
       "technicalCode": "ERR_NAME_NOT_RESOLVED",
@@ -193,7 +140,7 @@
       "url": "https://howellmotors.com",
       "finalUrl": "https://howellmotors.com",
       "statusCode": null,
-      "crawledAt": "2026-04-27T10:42:27.817Z",
+      "crawledAt": "2026-04-27T13:13:52.827Z",
       "sslCertificate": "safe",
       "reason": "page.goto: net::ERR_CONNECTION_REFUSED at https://howellmotors.com/",
       "technicalCode": "ERR_CONNECTION_REFUSED",
@@ -208,7 +155,7 @@
       "url": "https://handycars.com",
       "finalUrl": "https://handycars.com",
       "statusCode": null,
-      "crawledAt": "2026-04-27T10:42:10.116Z",
+      "crawledAt": "2026-04-27T13:13:30.440Z",
       "sslCertificate": "safe",
       "reason": "page.goto: net::ERR_CONNECTION_REFUSED at https://handycars.com/",
       "technicalCode": "ERR_CONNECTION_REFUSED",
@@ -223,7 +170,7 @@
       "url": "https://abcdpinturas.com.br",
       "finalUrl": "https://abcdpinturas.com.br",
       "statusCode": null,
-      "crawledAt": "2026-04-27T10:41:52.880Z",
+      "crawledAt": "2026-04-27T13:13:09.704Z",
       "sslCertificate": "safe",
       "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://abcdpinturas.com.br/",
       "technicalCode": "ERR_NAME_NOT_RESOLVED",
@@ -238,7 +185,7 @@
       "url": "https://ferienwohnung-kastell.de",
       "finalUrl": "https://ferienwohnung-kastell.de",
       "statusCode": null,
-      "crawledAt": "2026-04-27T10:41:45.010Z",
+      "crawledAt": "2026-04-27T13:12:59.607Z",
       "sslCertificate": "safe",
       "reason": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://ferienwohnung-kastell.de/",
       "technicalCode": "ERR_NAME_NOT_RESOLVED",
@@ -253,7 +200,7 @@
       "url": "https://gogroupauto.com",
       "finalUrl": "https://gogroupauto.com",
       "statusCode": null,
-      "crawledAt": "2026-04-27T10:41:35.983Z",
+      "crawledAt": "2026-04-27T13:12:49.514Z",
       "sslCertificate": "safe",
       "reason": "page.goto: net::ERR_CONNECTION_REFUSED at https://gogroupauto.com/",
       "technicalCode": "ERR_CONNECTION_REFUSED",
