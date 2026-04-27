@@ -1,5 +1,3 @@
-# Website Tech Scraper - Debate Topics
-
 ## 1) Main issues in the current implementation and how to tackle them
 
 1. Result collection is not run-scoped and does a full queue history scan.
@@ -43,7 +41,7 @@
 
 Pragmatic target: treat this as a distributed crawl platform, not a single-run script.
 
-1. Architecture split (week 1-2)
+1. Architecture split
 
 - Split into 3 services:
   - Scheduler/ingestion (domain batches, dedupe, prioritization).
@@ -51,26 +49,26 @@ Pragmatic target: treat this as a distributed crawl platform, not a single-run s
   - Detection workers (rule matching on extracted artifacts).
 - Keep raw crawl artifacts minimal and normalized (headers, HTML hash + sampled HTML, script URLs, meta, cookies, DNS snapshot).
 
-2. Horizontal execution (week 2-4)
+2. Horizontal execution
 
 - Run many worker replicas in containers.
 - Shard queues by domain hash/TLD to spread hot spots.
 - Use autoscaling based on queue lag and worker saturation.
 - Use browser pooling (N contexts per browser, controlled recycle policy) to reduce launch overhead.
 
-3. Storage and data flow (week 3-5)
+3. Storage and data flow
 
 - Stop collecting all results in memory.
 - Write results as partitioned Parquet (date/run shard) or stream to Kafka + sink.
 - Maintain run metadata table (runId, start/end, success/fail counts, SLA metrics).
 
-4. Reliability and SLA controls (week 4-6)
+4. Reliability and SLA controls
 
 - Retries with reason-aware policies (DNS failures vs TLS vs timeout).
 - Circuit breakers per ASN/domain group when error spikes appear.
 - Idempotency keys and dedupe to avoid duplicate expensive crawls.
 
-5. Performance guardrails (continuous)
+5. Performance guardrails
 
 - Define crawl budgets:
   - max requests/domain,
